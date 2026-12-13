@@ -5,22 +5,22 @@
 class F2 < Formula
   desc "F2 is a cross-platform command-line tool for batch renaming files and directories quickly and safely"
   homepage "https://f2.freshman.tech"
-  version "2.3.0"
+  version "2.3.1"
 
   depends_on "exiftool" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ayoisaiah/f2/releases/download/v2.3.0/f2_2.3.0_darwin_amd64.tar.gz"
-      sha256 "71b4488a7731196b31f30a45c77ce7ca2ffb06cd983c661b04f94986824e93dc"
+      url "https://github.com/ayoisaiah/f2/releases/download/v2.3.1/f2_2.3.1_darwin_amd64.tar.gz"
+      sha256 "e2f0b63e2092b02b4c9f3acccd1b8b67ec39bb0a1d5ff51ad727190ee571c30e"
 
       define_method(:install) do
         bin.install "f2"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ayoisaiah/f2/releases/download/v2.3.0/f2_2.3.0_darwin_arm64.tar.gz"
-      sha256 "3816dd454f142997a1e15e237080c901bcd90c9959bd064e86c8a4b77e333bfb"
+      url "https://github.com/ayoisaiah/f2/releases/download/v2.3.1/f2_2.3.1_darwin_arm64.tar.gz"
+      sha256 "2f54328f9f75f5d10fab78c2bd7bc401aa8814e15e3c06f1dc9b061b264f17fa"
 
       define_method(:install) do
         bin.install "f2"
@@ -30,15 +30,15 @@ class F2 < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ayoisaiah/f2/releases/download/v2.3.0/f2_2.3.0_linux_amd64.tar.gz"
-      sha256 "be32d6fa14fef125d9b5fb4ec963891e074ee1b72d2725c6b703d969e93fd645"
+      url "https://github.com/ayoisaiah/f2/releases/download/v2.3.1/f2_2.3.1_linux_amd64.tar.gz"
+      sha256 "e4bbbf4c29aa539d011e7fe2757cbccfbe495078649f66d69668d99005a0a358"
       define_method(:install) do
         bin.install "f2"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ayoisaiah/f2/releases/download/v2.3.0/f2_2.3.0_linux_arm64.tar.gz"
-      sha256 "30e6007bbd8a4976cd6625d212042d8f4af44ec53699130aebc1e09a805b4d42"
+      url "https://github.com/ayoisaiah/f2/releases/download/v2.3.1/f2_2.3.1_linux_arm64.tar.gz"
+      sha256 "ccd1b99843bee1b1b05243b935343db20d696a6b18d2301e9c07bd3427f445da"
       define_method(:install) do
         bin.install "f2"
       end
